@@ -1,4 +1,4 @@
-Hundir la flota.
+
 
 Este proyecto trata de imitar el tradicional juego de mesa de uno contra uno, pero al no ser posible añadir otro jugador, jugamos contra la máquina.
 
